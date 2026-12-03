@@ -1,0 +1,50 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": false,
+    "network": {
+      "allowedDomains": [
+        "pypi.org",
+        "files.pythonhosted.org",
+        "registry.npmjs.org",
+        "github.com",
+        "codeload.github.com",
+        "objects.githubusercontent.com",
+        "raw.githubusercontent.com",
+        "release-assets.githubusercontent.com",
+        "astral.sh"
+      ],
+      "allowLocalBinding": true
+    }
+  },
+  "permissions": {
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.config/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.gnupg/**)",
+      "Read(~/.netrc)",
+      "Read(~/Library/Keychains/**)",
+      "Read(~/Desktop/**)",
+      "Read(~/Documents/**)",
+      "Read(~/Downloads/**)",
+      "Read(~/danke-site/**)",
+      "Read(~/wp-asistan/**)",
+      "Read(~/five-and-more-devir/**)",
+      "Read(~/gmag-devir/**)",
+      "Edit(~/.claude/**)",
+      "Edit(~/Library/**)",
+      "Edit(~/.zshrc)",
+      "Edit(~/.bashrc)",
+      "Edit(~/.profile)",
+      "Bash(git push:*)",
+      "Bash(gh:*)",
+      "Bash(sudo:*)",
+      "Bash(launchctl:*)",
+      "Bash(ssh:*)",
+      "Bash(scp:*)",
+      "Bash(security:*)"
+    ]
+  }
+}

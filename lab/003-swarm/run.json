@@ -1,0 +1,17 @@
+{
+ "repo": "openai/swarm",
+ "date": "2026-12-03",
+ "result": "works",
+ "agent_model": "opus",
+ "agent_minutes": 5.1,
+ "agent": {
+  "turns": 23,
+  "out_tokens": 14345,
+  "cost_usd_equiv": 1.07,
+  "reply": "done works"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 14,
+ "bridge_tokens_in": 18270,
+ "bridge_tokens_out": 3414
+}

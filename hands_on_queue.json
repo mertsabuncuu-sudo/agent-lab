@@ -1,0 +1,20 @@
+[
+ "openai/swarm",
+ "camel-ai/camel",
+ "VRSEN/agency-swarm",
+ "kyegomez/swarms",
+ "FoundationAgents/MetaGPT",
+ "hindsightai/hindsight",
+ "tigerless-labs/agent-memory",
+ "google/ax",
+ "agentuniverse-ai/agentUniverse",
+ "katanemo/plano",
+ "volcengine/OpenViking",
+ "HKUDS/DeepCode",
+ "cft0808/edict",
+ "anomalyco/opencode",
+ "herdrdev/herdr",
+ "stablyai/orca",
+ "pingdotgg/t3code",
+ "Yeachan-Heo/oh-my-claudecode"
+]

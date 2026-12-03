@@ -65,6 +65,9 @@ def entries():
     out = []
     for d in sorted((ROOT / "lab").glob("[0-9][0-9][0-9]-*")):
         m = d / "meta.json"
+        if not m.exists() and (d / "run.json").exists():  # hands-on entry without a field note
+            j = json.loads((d / "run.json").read_text(encoding="utf-8"))
+            m.write_text(json.dumps({"repo": j["repo"], "date": j["date"]}, indent=1) + "\n", encoding="utf-8")
         if m.exists():
             e = json.loads(m.read_text(encoding="utf-8"))
             e["dir"] = d.name
@@ -73,6 +76,8 @@ def entries():
             e["verdict"] = v.group(1).strip() if v else ""
             r = d / "result.json"
             e["ci"] = json.loads(r.read_text(encoding="utf-8")) if r.exists() else None
+            h = d / "run.json"
+            e["run"] = json.loads(h.read_text(encoding="utf-8")) if h.exists() else None
             out.append(e)
     return out
 
@@ -82,8 +87,10 @@ def index():
     rows = []
     for e in reversed(es):
         ci = "pending" if e["ci"] is None else ("installs in %ss" % e["ci"].get("seconds", "?") if e["ci"].get("exit") == 0 else "smoke test fails")
-        rows.append("| [%s](lab/%s/NOTE.md) | [%s](https://github.com/%s) | %s | %s | %s | %s |" % (
-            e["dir"][:3], e["dir"], e["repo"], e["repo"], e.get("language") or "", e.get("license") or "", ci, e["verdict"].replace("|", "/")))
+        run = "not yet" if not e["run"] else "[%s](lab/%s/RUN.md)" % (e["run"]["result"], e["dir"])
+        first = "RUN.md" if e["run"] else "NOTE.md"
+        rows.append("| [%s](lab/%s/%s) | [%s](https://github.com/%s) | %s | %s | %s | %s |" % (
+            e["dir"][:3], e["dir"], first, e["repo"], e["repo"], e.get("language") or "", ci, run, e["verdict"].replace("|", "/")))
     tpl = (ROOT / "tasks" / "README.tpl.md").read_text(encoding="utf-8")
     (ROOT / "README.md").write_text(tpl.replace("{{COUNT}}", str(len(es))).replace("{{ROWS}}", "\n".join(rows) or "| | | | | | |"), encoding="utf-8")
 
