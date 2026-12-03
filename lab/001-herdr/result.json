@@ -1,0 +1,19 @@
+{
+ "exit": 0,
+ "seconds": 1,
+ "date": "2026-12-03",
+ "log_tail": [
+  "  [32m>[0m detected linux/x86_64",
+  "  [32m>[0m fetching latest release manifest...",
+  "sh: 47: printf: printf: I/O error",
+  "sh: 57: printf: printf: I/O error",
+  "sh: 67: printf: printf: I/O error",
+  "  [32m>[0m downloading v0.9.5...",
+  "  [32m>[0m installed herdr to /home/runner/.local/bin/herdr",
+  "",
+  "  [32m>[0m ready. run 'herdr' to get started.",
+  "",
+  "/home/runner/.local/bin/herdr",
+  "herdr smoke test passed"
+ ]
+}
