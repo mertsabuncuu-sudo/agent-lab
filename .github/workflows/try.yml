@@ -69,6 +69,7 @@ jobs:
                   continue
               code, secs = (t.read_text().split() + ["1", "0"])[:2]
               log = (pathlib.Path("out") / (name + ".log")).read_text(errors="replace")[-1500:]
+              log = re.sub(r"\x1b\[[0-9;]*[A-Za-z]", "", log)
               log = re.sub(r"[^\x20-\x7e\n]", "", log)
               (d / "result.json").write_text(json.dumps({"exit": int(code), "seconds": int(secs), "date": datetime.date.today().isoformat(), "log_tail": log.splitlines()[-12:]}, indent=1) + "\n")
           EOF
