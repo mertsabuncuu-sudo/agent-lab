@@ -128,7 +128,9 @@ def main():
     try:
         res = json.loads(r.stdout)
         u = res.get("usage") or {}
-        meta["tokens_in"] = (u.get("input_tokens") or 0) + (u.get("cache_read_input_tokens") or 0) + (u.get("cache_creation_input_tokens") or 0)
+        meta["tokens_in"] = (u.get("input_tokens") or 0) + (u.get("cache_creation_input_tokens") or 0)
+        meta["tokens_cached"] = u.get("cache_read_input_tokens") or 0  # context re-read from cache on each turn, billed at a fraction
+        meta["turns"] = res.get("num_turns")
         meta["tokens_out"] = u.get("output_tokens")
         meta["cost_usd"] = round(res.get("total_cost_usd") or 0, 4)
     except Exception:
