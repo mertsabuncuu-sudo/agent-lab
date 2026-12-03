@@ -1,0 +1,11 @@
+{
+ "repo": "herdrdev/herdr",
+ "date": "2026-12-03",
+ "description": "the runtime your coding agents live on",
+ "stars": 54005,
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "last_push": "2026-12-01",
+ "model": "haiku",
+ "commit": ""
+}

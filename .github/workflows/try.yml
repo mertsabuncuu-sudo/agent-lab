@@ -1,0 +1,80 @@
+name: try
+
+# Runs each new entry's smoke test on a clean runner and commits the result next to the note.
+# The test job has a read-only token and no secrets; only the second job can write, and it
+# treats the test output as data.
+
+on:
+  push:
+    paths: ["lab/*/try.sh"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run smoke tests that have no result yet
+        run: |
+          mkdir -p out
+          for d in lab/*/; do
+            name=$(basename "$d")
+            [ -f "$d/try.sh" ] || continue
+            [ -f "$d/result.json" ] && continue
+            start=$(date +%s)
+            set +e
+            ( cd "$(mktemp -d)" && timeout 600 bash "$GITHUB_WORKSPACE/$d/try.sh" ) > "out/$name.log" 2>&1
+            code=$?
+            set -e
+            echo "$code $(( $(date +%s) - start ))" > "out/$name.txt"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: out
+          if-no-files-found: ignore
+
+  record:
+    needs: try
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: results
+          path: out
+        continue-on-error: true
+      - name: Write result.json files
+        run: |
+          python3 - <<'EOF'
+          import json, pathlib, re, datetime
+          for t in pathlib.Path("out").glob("*.txt"):
+              name = t.stem
+              d = pathlib.Path("lab") / name
+              if not re.fullmatch(r"\d{3}-[a-z0-9-]+", name) or not d.is_dir():
+                  continue
+              code, secs = (t.read_text().split() + ["1", "0"])[:2]
+              log = (pathlib.Path("out") / (name + ".log")).read_text(errors="replace")[-1500:]
+              log = re.sub(r"[^\x20-\x7e\n]", "", log)
+              (d / "result.json").write_text(json.dumps({"exit": int(code), "seconds": int(secs), "date": datetime.date.today().isoformat(), "log_tail": log.splitlines()[-12:]}, indent=1) + "\n")
+          EOF
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lab/*/result.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -q -m "ci: smoke test results"; git push -q; }
