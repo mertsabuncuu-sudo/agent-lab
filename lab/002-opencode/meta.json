@@ -1,0 +1,14 @@
+{
+ "repo": "anomalyco/opencode",
+ "date": "2026-12-03",
+ "description": "The open source coding agent.",
+ "stars": 230773,
+ "language": "TypeScript",
+ "license": "MIT",
+ "last_push": "2026-12-03",
+ "model": "haiku",
+ "commit": "7c5e2aa5",
+ "tokens_in": 736113,
+ "tokens_out": 8236,
+ "cost_usd": 0.0214
+}
