@@ -17,7 +17,7 @@ Notes say what was read. Numbers in the table come from CI or from the GitHub AP
 
 | # | Repository | Language | License | Clean install | Verdict |
 |---|---|---|---|---|---|
-| [002](lab/002-opencode/NOTE.md) | [anomalyco/opencode](https://github.com/anomalyco/opencode) | TypeScript | MIT | pending | OpenCode is a terminal coding agent with a built-in subagent tool, suited to hands-on code work rather than a general agent workflow platform. |
+| [002](lab/002-opencode/NOTE.md) | [anomalyco/opencode](https://github.com/anomalyco/opencode) | TypeScript | MIT | installs in 9s | OpenCode is a terminal coding agent with a built-in subagent tool, suited to hands-on code work rather than a general agent workflow platform. |
 | [001](lab/001-herdr/NOTE.md) | [herdrdev/herdr](https://github.com/herdrdev/herdr) | Rust | Apache-2.0 | installs in 1s | herdr is a terminal runtime, not an agent framework; it keeps agent panes alive and shows which are working, blocked, or idle. |
 
 ## Layout
