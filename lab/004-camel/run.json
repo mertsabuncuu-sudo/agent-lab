@@ -1,0 +1,17 @@
+{
+ "repo": "camel-ai/camel",
+ "date": "2026-12-04",
+ "result": "partly works (camel-ai 0.2.90, Python 3.10)",
+ "agent_model": "opus",
+ "agent_minutes": 25.0,
+ "agent": {
+  "turns": 50,
+  "out_tokens": 26680,
+  "cost_usd_equiv": 1.79,
+  "reply": "done partly works"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 184,
+ "bridge_tokens_in": 1069291,
+ "bridge_tokens_out": 72501
+}
