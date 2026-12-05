@@ -1,0 +1,17 @@
+{
+ "repo": "VRSEN/agency-swarm",
+ "date": "2026-12-05",
+ "result": "works \u2014 agency-swarm 1.11.0 (pulls openai-agents 0.18.1), Python 3.12.16",
+ "agent_model": "opus",
+ "agent_minutes": 161.6,
+ "agent": {
+  "turns": 40,
+  "out_tokens": 17623,
+  "cost_usd_equiv": 1.13,
+  "reply": "done works"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 34,
+ "bridge_tokens_in": 50653,
+ "bridge_tokens_out": 12414
+}
