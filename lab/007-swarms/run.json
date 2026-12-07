@@ -1,0 +1,17 @@
+{
+ "repo": "kyegomez/swarms",
+ "date": "2026-12-07",
+ "result": "works \u2014 swarms 18.0.0 (PyPI; pulls litellm 1.76.1, openai 3.65.0), Python 3.10.6",
+ "agent_model": "opus",
+ "agent_minutes": 6.8,
+ "agent": {
+  "turns": 38,
+  "out_tokens": 18768,
+  "cost_usd_equiv": 1.31,
+  "reply": "done works\n\nThe swarms pipeline ran and wrote `out/roas.md`. The write-up is in `RUN.md` (672 words).\n\n- **Install:** `swarms==18.0.0` installed in 27 s and pulls about 90 packages.\n- **Hello run:** t"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 28,
+ "bridge_tokens_in": 224527,
+ "bridge_tokens_out": 16571
+}
