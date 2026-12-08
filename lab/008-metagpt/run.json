@@ -1,0 +1,17 @@
+{
+ "repo": "FoundationAgents/MetaGPT",
+ "date": "2026-12-08",
+ "result": "partly works \u2014 metagpt 0.8.2 (PyPI, latest tag v0.8.2), Python 3.10.6",
+ "agent_model": "opus",
+ "agent_minutes": 19.5,
+ "agent": {
+  "turns": 74,
+  "out_tokens": 27170,
+  "cost_usd_equiv": 1.76,
+  "reply": "done partly works"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 24,
+ "bridge_tokens_in": 21275,
+ "bridge_tokens_out": 14870
+}

@@ -1,0 +1,6 @@
+llm:
+  api_type: "openai"
+  model: "gpt-4o-mini"
+  base_url: "http://127.0.0.1:8799/v1"
+  api_key: "sk-local"
+  stream: false

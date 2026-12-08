@@ -12,10 +12,11 @@ I run about ten scheduled marketing pipelines in production (content, reporting,
 
 The agent writes `RUN.md`. Call counts and token totals come from the bridge log, not from the agent.
 
-## Entries (6)
+## Entries (7)
 
 | # | Repository | Language | Clean install (CI) | Hands-on | Verdict |
 |---|---|---|---|---|---|
+| [008](lab/008-metagpt/RUN.md) | [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) |  | pending | [partly works — metagpt 0.8.2 (PyPI, latest tag v0.8.2), Python 3.10.6](lab/008-metagpt/RUN.md) |  |
 | [007](lab/007-swarms/RUN.md) | [kyegomez/swarms](https://github.com/kyegomez/swarms) |  | pending | [works — swarms 18.0.0 (PyPI; pulls litellm 1.76.1, openai 3.65.0), Python 3.10.6](lab/007-swarms/RUN.md) |  |
 | [005](lab/005-agency-swarm/RUN.md) | [VRSEN/agency-swarm](https://github.com/VRSEN/agency-swarm) |  | pending | [works — agency-swarm 1.11.0 (pulls openai-agents 0.18.1), Python 3.12.16](lab/005-agency-swarm/RUN.md) |  |
 | [004](lab/004-camel/RUN.md) | [camel-ai/camel](https://github.com/camel-ai/camel) |  | pending | [partly works (camel-ai 0.2.90, Python 3.10)](lab/004-camel/RUN.md) |  |
