@@ -12,10 +12,11 @@ I run about ten scheduled marketing pipelines in production (content, reporting,
 
 The agent writes `RUN.md`. Call counts and token totals come from the bridge log, not from the agent.
 
-## Entries (7)
+## Entries (8)
 
 | # | Repository | Language | Clean install (CI) | Hands-on | Verdict |
 |---|---|---|---|---|---|
+| [010](lab/010-hindsight/RUN.md) | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) |  | pending | [does not work (in this sandbox) — hindsight-all 1.3.1 (hindsight-api-slim 1.3.1, hindsight-client 1.3.1, pg0-embedded 0.18.1), Python 3.12.16](lab/010-hindsight/RUN.md) |  |
 | [008](lab/008-metagpt/RUN.md) | [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) |  | pending | [partly works — metagpt 0.8.2 (PyPI, latest tag v0.8.2), Python 3.10.6](lab/008-metagpt/RUN.md) |  |
 | [007](lab/007-swarms/RUN.md) | [kyegomez/swarms](https://github.com/kyegomez/swarms) |  | pending | [works — swarms 18.0.0 (PyPI; pulls litellm 1.76.1, openai 3.65.0), Python 3.10.6](lab/007-swarms/RUN.md) |  |
 | [005](lab/005-agency-swarm/RUN.md) | [VRSEN/agency-swarm](https://github.com/VRSEN/agency-swarm) |  | pending | [works — agency-swarm 1.11.0 (pulls openai-agents 0.18.1), Python 3.12.16](lab/005-agency-swarm/RUN.md) |  |

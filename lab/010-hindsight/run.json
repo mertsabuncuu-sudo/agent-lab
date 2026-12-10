@@ -1,0 +1,17 @@
+{
+ "repo": "hindsightai/hindsight",
+ "date": "2026-12-10",
+ "result": "does not work (in this sandbox) \u2014 hindsight-all 1.3.1 (hindsight-api-slim 1.3.1, hindsight-client 1.3.1, pg0-embedded 0.18.1), Python 3.12.16",
+ "agent_model": "opus",
+ "agent_minutes": 46.1,
+ "agent": {
+  "turns": 34,
+  "out_tokens": 17256,
+  "cost_usd_equiv": 1.08,
+  "reply": "done does not work\n\nNote: the stand-in embeddings server I started (`stub/fake_tei.py`, port 8811) is still running, and the sandbox won't let me stop it. Run `pkill -f fake_tei.py` in your own termin"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 5,
+ "bridge_tokens_in": 18875,
+ "bridge_tokens_out": 20
+}
