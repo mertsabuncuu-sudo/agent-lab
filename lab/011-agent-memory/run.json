@@ -1,0 +1,17 @@
+{
+ "repo": "tigerless-labs/agent-memory",
+ "date": "2026-12-11",
+ "result": "partly works \u2014 agent-memory 0.1.0 (no PyPI release or tag; commit 2648ba0, 2026-11-12), Python 3.15.2 via uv",
+ "agent_model": "opus",
+ "agent_minutes": 4.5,
+ "agent": {
+  "turns": 41,
+  "out_tokens": 17746,
+  "cost_usd_equiv": 1.25,
+  "reply": "done partly works"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 7,
+ "bridge_tokens_in": 25664,
+ "bridge_tokens_out": 3990
+}
