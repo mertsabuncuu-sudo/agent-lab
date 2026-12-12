@@ -12,10 +12,11 @@ I run about ten scheduled marketing pipelines in production (content, reporting,
 
 The agent writes `RUN.md`. Call counts and token totals come from the bridge log, not from the agent.
 
-## Entries (9)
+## Entries (10)
 
 | # | Repository | Language | Clean install (CI) | Hands-on | Verdict |
 |---|---|---|---|---|---|
+| [012](lab/012-ax/RUN.md) | [google/ax](https://github.com/google/ax) |  | pending | [does not work (in this sandbox) — ax CLI v0.4.0 (API v1alpha1), latest release tag v0.4.0](lab/012-ax/RUN.md) |  |
 | [011](lab/011-agent-memory/RUN.md) | [tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory) |  | pending | [partly works — agent-memory 0.1.0 (no PyPI release or tag; commit 2648ba0, 2026-11-12), Python 3.15.2 via uv](lab/011-agent-memory/RUN.md) |  |
 | [010](lab/010-hindsight/RUN.md) | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) |  | pending | [does not work (in this sandbox) — hindsight-all 1.3.1 (hindsight-api-slim 1.3.1, hindsight-client 1.3.1, pg0-embedded 0.18.1), Python 3.12.16](lab/010-hindsight/RUN.md) |  |
 | [008](lab/008-metagpt/RUN.md) | [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) |  | pending | [partly works — metagpt 0.8.2 (PyPI, latest tag v0.8.2), Python 3.10.6](lab/008-metagpt/RUN.md) |  |

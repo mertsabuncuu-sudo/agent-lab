@@ -1,0 +1,17 @@
+{
+ "repo": "google/ax",
+ "date": "2026-12-12",
+ "result": "does not work (in this sandbox) \u2014 ax CLI v0.4.0 (API v1alpha1), latest release tag v0.4.0",
+ "agent_model": "opus",
+ "agent_minutes": 13.0,
+ "agent": {
+  "turns": 38,
+  "out_tokens": 13027,
+  "cost_usd_equiv": 0.97,
+  "reply": "done does not work"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 0,
+ "bridge_tokens_in": 0,
+ "bridge_tokens_out": 0
+}

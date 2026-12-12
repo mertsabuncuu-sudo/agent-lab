@@ -1,0 +1,50 @@
+# AX v0.4.0 manifests for the glossary pipeline. NOT EXECUTED: no container engine in the test sandbox.
+# Writer, Checker, Publisher are three Tasks binding one Workspace. Each Task gets its own sandbox and
+# /workspace copy (per docs), so passing the draft between them would need extra glue (not solved here).
+# steps.sh (the per-step script) was not written: nothing could run.
+# The model is called directly from the task (AX `Model` supports only provider: google / Gemini API).
+apiVersion: ax.io/v1alpha1
+kind: Gateway
+metadata: {name: llm}
+spec:
+  egress:
+    - https: {hostnames: ["llm.example.internal"]}   # OpenAI-compatible endpoint; 127.0.0.1 on the laptop is not reachable from a Kind sandbox
+---
+apiVersion: ax.io/v1alpha1
+kind: Workspace
+metadata: {name: glossary}
+spec:
+  profile:
+    image: "ghcr.io/google/ax/ax-runner@sha256:a01acd89df60235eae7675ab9fa7883c6f2e19488745d4c74aa3e6974aadab25"
+  setup:
+    files:
+      - path: fixtures/existing.md
+        content: |
+          # CTR (click-through rate)
+          (copy of fixtures/existing.md)
+---
+apiVersion: ax.io/v1alpha1
+kind: Task
+metadata: {name: roas-writer}
+spec:
+  workspace: {name: glossary}
+  gateway: {name: llm}
+  env:
+    - {name: OPENAI_BASE_URL, value: "https://llm.example.internal/v1"}
+  commands: ["sh", "-c", "sh /workspace/steps.sh write ROAS"]
+---
+apiVersion: ax.io/v1alpha1
+kind: Task
+metadata: {name: roas-checker}
+spec:
+  workspace: {name: glossary}
+  commands: ["sh", "-c", "sh /workspace/steps.sh check"]
+  debug: true   # needed so run.sh can read the draft with ax ssh
+---
+apiVersion: ax.io/v1alpha1
+kind: Task
+metadata: {name: roas-publisher}
+spec:
+  workspace: {name: glossary}
+  commands: ["sh", "-c", "sh /workspace/steps.sh publish"]
+  debug: true
