@@ -1,0 +1,7 @@
+name: 'checker_tool'
+description: 'Rejects a draft that is too similar to an existing glossary page'
+tool_type: 'func'
+input_keys: ['draft']
+threshold: 0.6
+fixtures_dir: 'fixtures'
+meta_class: 'glossary_app.intelligence.agentic.tool.glossary_tools.CheckerTool'

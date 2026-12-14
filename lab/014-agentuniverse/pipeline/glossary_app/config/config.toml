@@ -1,0 +1,17 @@
+[BASE_INFO]
+appname = 'glossary_app'
+
+[PACKAGE_PATH_INFO]
+ROOT_PACKAGE = 'glossary_app'
+
+[CORE_PACKAGE]
+default = ['${ROOT_PACKAGE}.intelligence.agentic']
+agent = ['${ROOT_PACKAGE}.intelligence.agentic.agent']
+llm = ['${ROOT_PACKAGE}.intelligence.agentic.llm']
+tool = ['${ROOT_PACKAGE}.intelligence.agentic.tool']
+
+[SUB_CONFIG_PATH]
+log_config_path = './log_config.toml'
+
+[DB]
+system_db_uri = 'sqlite:///out/.au_system.db'

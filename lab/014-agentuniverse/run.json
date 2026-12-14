@@ -1,0 +1,17 @@
+{
+ "repo": "agentuniverse-ai/agentUniverse",
+ "date": "2026-12-14",
+ "result": "works \u2014 agentUniverse 0.0.19.1 (PyPI, examples from tag v0.0.19.1), Python 3.10.6",
+ "agent_model": "opus",
+ "agent_minutes": 175.9,
+ "agent": {
+  "turns": 57,
+  "out_tokens": 22826,
+  "cost_usd_equiv": 1.78,
+  "reply": "done works \u2014 agentUniverse 0.0.19.1 produced `out/roas.md`. It took three fixes: examples from the v0.0.19.1 tag, an offline token counter, and an explicit database path. A killed run started over ins"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 6,
+ "bridge_tokens_in": 9372,
+ "bridge_tokens_out": 3600
+}

@@ -1,0 +1,9 @@
+# OpenAI-compatible local endpoint; base URL and key come from OPENAI_API_BASE / OPENAI_API_KEY
+name: 'local-llm'
+description: 'local OpenAI-compatible endpoint'
+model_name: 'gpt-4o-mini'
+temperature: 0.3
+max_tokens: 800
+streaming: False
+max_context_length: 128000
+meta_class: 'glossary_app.intelligence.agentic.llm.offline_openai_llm.OfflineOpenAILLM'

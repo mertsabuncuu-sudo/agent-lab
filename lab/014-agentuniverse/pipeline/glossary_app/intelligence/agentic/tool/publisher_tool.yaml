@@ -1,0 +1,5 @@
+name: 'publisher_tool'
+description: 'Writes an approved glossary page to disk'
+tool_type: 'func'
+input_keys: ['draft', 'path']
+meta_class: 'glossary_app.intelligence.agentic.tool.glossary_tools.PublisherTool'
