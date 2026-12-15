@@ -1,0 +1,17 @@
+{
+ "repo": "katanemo/plano",
+ "date": "2026-12-15",
+ "result": "does not work (in this sandbox) \u2014 planoai 0.4.40 (PyPI, latest tag 0.4.40; Envoy v1.37.8, brightstaff + WASM 0.4.40), Python 3.10.6, native mode",
+ "agent_model": "opus",
+ "agent_minutes": 35.4,
+ "agent": {
+  "turns": 57,
+  "out_tokens": 23422,
+  "cost_usd_equiv": 1.68,
+  "reply": "done does not work (note: Plano processes 58142 and 58144 are still running, and the sandbox wouldn't let me stop them; stop them from your own terminal with `kill 58142 58144`)"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 5,
+ "bridge_tokens_in": 18863,
+ "bridge_tokens_out": 179
+}

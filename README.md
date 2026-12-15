@@ -12,10 +12,11 @@ I run about ten scheduled marketing pipelines in production (content, reporting,
 
 The agent writes `RUN.md`. Call counts and token totals come from the bridge log, not from the agent.
 
-## Entries (11)
+## Entries (12)
 
 | # | Repository | Language | Clean install (CI) | Hands-on | Verdict |
 |---|---|---|---|---|---|
+| [015](lab/015-plano/RUN.md) | [katanemo/plano](https://github.com/katanemo/plano) |  | pending | [does not work (in this sandbox) — planoai 0.4.40 (PyPI, latest tag 0.4.40; Envoy v1.37.8, brightstaff + WASM 0.4.40), Python 3.10.6, native mode](lab/015-plano/RUN.md) |  |
 | [014](lab/014-agentuniverse/RUN.md) | [agentuniverse-ai/agentUniverse](https://github.com/agentuniverse-ai/agentUniverse) |  | pending | [works — agentUniverse 0.0.19.1 (PyPI, examples from tag v0.0.19.1), Python 3.10.6](lab/014-agentuniverse/RUN.md) |  |
 | [012](lab/012-ax/RUN.md) | [google/ax](https://github.com/google/ax) |  | pending | [does not work (in this sandbox) — ax CLI v0.4.0 (API v1alpha1), latest release tag v0.4.0](lab/012-ax/RUN.md) |  |
 | [011](lab/011-agent-memory/RUN.md) | [tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory) |  | pending | [partly works — agent-memory 0.1.0 (no PyPI release or tag; commit 2648ba0, 2026-11-12), Python 3.15.2 via uv](lab/011-agent-memory/RUN.md) |  |

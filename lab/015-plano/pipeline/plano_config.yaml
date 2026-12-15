@@ -1,0 +1,20 @@
+version: v0.3.0
+
+# Checker = Plano output filter: sees the Writer's LLM response before the caller does.
+filters:
+  - id: checker
+    url: http://127.0.0.1:10510
+    type: http
+
+model_providers:
+  - model: openai/gpt-4o-mini
+    access_key: $OPENAI_API_KEY
+    base_url: http://127.0.0.1:8898/v1   # relay.py -> local endpoint (sandbox workaround)
+    default: true
+
+listeners:
+  - type: model
+    name: glossary_gateway
+    port: 12000
+    output_filters:
+      - checker
