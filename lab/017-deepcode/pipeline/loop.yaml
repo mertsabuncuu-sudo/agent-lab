@@ -1,0 +1,22 @@
+name: glossary-roas
+nodes:
+  - id: writer
+    kind: agent
+    role: writer
+    prompt: Draft drafts/roas.md, a glossary page for ROAS
+    artifacts: [draft]
+  - id: checker
+    kind: script
+    command: python3 pipeline/check.py drafts/roas.md fixtures/existing.md
+  - id: gate
+    kind: human_gate
+    prompt: Approve publishing drafts/roas.md to out/roas.md
+  - id: publisher
+    kind: agent
+    role: publisher
+    prompt: Copy drafts/roas.md to out/roas.md
+    artifacts: [page]
+edges:
+  - {source: writer, target: checker}
+  - {source: checker, target: gate}
+  - {source: gate, target: publisher}

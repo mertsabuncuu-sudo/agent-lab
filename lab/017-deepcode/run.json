@@ -1,0 +1,17 @@
+{
+ "repo": "HKUDS/DeepCode",
+ "date": "2026-12-17",
+ "result": "partly works \u2014 deepcode-hku 2.5.0 (PyPI, latest tag v2.5.0), Python 3.12.16 via uv",
+ "agent_model": "opus",
+ "agent_minutes": 27.1,
+ "agent": {
+  "turns": 82,
+  "out_tokens": 30495,
+  "cost_usd_equiv": 2.04,
+  "reply": "done partly works"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 54,
+ "bridge_tokens_in": 633038,
+ "bridge_tokens_out": 39030
+}
