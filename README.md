@@ -12,10 +12,11 @@ I run about ten scheduled marketing pipelines in production (content, reporting,
 
 The agent writes `RUN.md`. Call counts and token totals come from the bridge log, not from the agent.
 
-## Entries (14)
+## Entries (15)
 
 | # | Repository | Language | Clean install (CI) | Hands-on | Verdict |
 |---|---|---|---|---|---|
+| [018](lab/018-edict/RUN.md) | [cft0808/edict](https://github.com/cft0808/edict) |  | pending | [partly works — edict main @ 14a2075 (2026-05-06, no release tags) on OpenClaw 2026.12.14 (npm), Python 3.10.6](lab/018-edict/RUN.md) |  |
 | [017](lab/017-deepcode/RUN.md) | [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) |  | pending | [partly works — deepcode-hku 2.5.0 (PyPI, latest tag v2.5.0), Python 3.12.16 via uv](lab/017-deepcode/RUN.md) |  |
 | [016](lab/016-openviking/RUN.md) | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) |  | pending | [partly works — openviking 0.5.9 (PyPI, latest tag v0.5.9; openviking_sdk 0.1.24), Python 3.10.6, local server mode](lab/016-openviking/RUN.md) |  |
 | [015](lab/015-plano/RUN.md) | [katanemo/plano](https://github.com/katanemo/plano) |  | pending | [does not work (in this sandbox) — planoai 0.4.40 (PyPI, latest tag 0.4.40; Envoy v1.37.8, brightstaff + WASM 0.4.40), Python 3.10.6, native mode](lab/015-plano/RUN.md) |  |

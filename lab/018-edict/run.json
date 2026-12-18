@@ -1,0 +1,17 @@
+{
+ "repo": "cft0808/edict",
+ "date": "2026-12-18",
+ "result": "partly works \u2014 edict main @ 14a2075 (2026-05-06, no release tags) on OpenClaw 2026.12.14 (npm), Python 3.10.6",
+ "agent_model": "opus",
+ "agent_minutes": 31.8,
+ "agent": {
+  "turns": 62,
+  "out_tokens": 24427,
+  "cost_usd_equiv": 2.04,
+  "reply": "done partly works"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 15,
+ "bridge_tokens_in": 215312,
+ "bridge_tokens_out": 4723
+}
