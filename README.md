@@ -29,7 +29,7 @@ The agent writes `RUN.md`. Call counts and token totals come from the bridge log
 | [005](lab/005-agency-swarm/RUN.md) | [VRSEN/agency-swarm](https://github.com/VRSEN/agency-swarm) |  | pending | [works — agency-swarm 1.11.0 (pulls openai-agents 0.18.1), Python 3.12.16](lab/005-agency-swarm/RUN.md) |  |
 | [004](lab/004-camel/RUN.md) | [camel-ai/camel](https://github.com/camel-ai/camel) |  | pending | [partly works (camel-ai 0.2.90, Python 3.10)](lab/004-camel/RUN.md) |  |
 | [003](lab/003-swarm/RUN.md) | [openai/swarm](https://github.com/openai/swarm) |  | pending | [works](lab/003-swarm/RUN.md) |  |
-| [002](lab/002-opencode/NOTE.md) | [anomalyco/opencode](https://github.com/anomalyco/opencode) | TypeScript | installs in 9s | not yet | OpenCode is a terminal coding agent with a built-in subagent tool, suited to hands-on code work rather than a general agent workflow platform. |
+| [002](lab/002-opencode/RUN.md) | [anomalyco/opencode](https://github.com/anomalyco/opencode) | TypeScript | installs in 9s | [works — opencode-ai 1.19.6 (npm, latest; Bun-built binary), macOS arm64](lab/002-opencode/RUN.md) | OpenCode is a terminal coding agent with a built-in subagent tool, suited to hands-on code work rather than a general agent workflow platform. |
 | [001](lab/001-herdr/NOTE.md) | [herdrdev/herdr](https://github.com/herdrdev/herdr) | Rust | installs in 1s | not yet | herdr is a terminal runtime, not an agent framework; it keeps agent panes alive and shows which are working, blocked, or idle. |
 
 ## Layout

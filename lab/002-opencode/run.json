@@ -1,0 +1,17 @@
+{
+ "repo": "anomalyco/opencode",
+ "date": "2026-12-21",
+ "result": "works \u2014 opencode-ai 1.19.6 (npm, latest; Bun-built binary), macOS arm64",
+ "agent_model": "opus",
+ "agent_minutes": 24.9,
+ "agent": {
+  "turns": 55,
+  "out_tokens": 23554,
+  "cost_usd_equiv": 1.37,
+  "reply": "done works"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 95,
+ "bridge_tokens_in": 500019,
+ "bridge_tokens_out": 31286
+}
