@@ -1,0 +1,17 @@
+{
+ "repo": "herdrdev/herdr",
+ "date": "2026-12-22",
+ "result": "does not work (in this sandbox) \u2014 herdr 0.9.5 (GitHub release binary, latest per `distribution/latest.json`), macOS arm64",
+ "agent_model": "opus",
+ "agent_minutes": 19.7,
+ "agent": {
+  "turns": 38,
+  "out_tokens": 13607,
+  "cost_usd_equiv": 1.08,
+  "reply": "done does not work (in this sandbox)"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 1,
+ "bridge_tokens_in": 4017,
+ "bridge_tokens_out": 235
+}
