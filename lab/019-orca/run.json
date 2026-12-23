@@ -1,0 +1,17 @@
+{
+ "repo": "stablyai/orca",
+ "date": "2026-12-23",
+ "result": "does not work (in this sandbox) \u2014 Orca 1.4.320 (GitHub release `Orca-1.4.320-arm64-mac.zip`, latest per `latest-mac.yml`, released 2026-12-23), macOS arm64",
+ "agent_model": "opus",
+ "agent_minutes": 89.5,
+ "agent": {
+  "turns": 56,
+  "out_tokens": 16466,
+  "cost_usd_equiv": 1.36,
+  "reply": "done does not work"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 0,
+ "bridge_tokens_in": 0,
+ "bridge_tokens_out": 0
+}
