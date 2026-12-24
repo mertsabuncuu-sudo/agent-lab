@@ -1,0 +1,10 @@
+{
+  "workflowsEnabled": true,
+  "defaultModelSelection": { "instanceId": "opencode", "model": "local/gpt-4o-mini" },
+  "textGenerationModelSelection": { "instanceId": "opencode", "model": "local/gpt-4o-mini" },
+  "providerInstances": {
+    "codex": { "driver": "codex", "enabled": false },
+    "claudeAgent": { "driver": "claudeAgent", "enabled": false },
+    "opencode": { "driver": "opencode", "enabled": true }
+  }
+}

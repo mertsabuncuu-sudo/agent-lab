@@ -1,0 +1,17 @@
+{
+ "repo": "pingdotgg/t3code",
+ "date": "2026-12-24",
+ "result": "works \u2014 t3 0.1.17 (npm, latest; self-contained runtime from the GitHub release), driving opencode-ai 1.19.6, macOS arm64",
+ "agent_model": "opus",
+ "agent_minutes": 173.2,
+ "agent": {
+  "turns": 50,
+  "out_tokens": 22887,
+  "cost_usd_equiv": 2.82,
+  "reply": "One T3 Code server from my first attempt is still running on port 3773, because the sandbox won't let me stop it. To stop it, run `kill 52663` in your own terminal, after checking with `ps -p 52663` t"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 37,
+ "bridge_tokens_in": 1140787,
+ "bridge_tokens_out": 21627
+}
