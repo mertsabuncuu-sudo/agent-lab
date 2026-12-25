@@ -1,0 +1,17 @@
+{
+ "repo": "Yeachan-Heo/oh-my-claudecode",
+ "date": "2026-12-25",
+ "result": "partly works \u2014 oh-my-claude-sisyphus 5.29.0 (npm, latest), Claude Code 2.1.358 as host, Node 24, macOS arm64. The `omc graph` runtime ran the whole shared task. `omc setup` and the in-session modes (`/autopilot`, `/team`) were not tested.",
+ "agent_model": "opus",
+ "agent_minutes": 25.5,
+ "agent": {
+  "turns": 24,
+  "out_tokens": 17740,
+  "cost_usd_equiv": 1.38,
+  "reply": "done partly works"
+ },
+ "bridge_model": "haiku",
+ "bridge_calls": 63,
+ "bridge_tokens_in": 478686,
+ "bridge_tokens_out": 18987
+}

@@ -1,0 +1,22 @@
+{
+  "descriptor_version": 1, "run_id": "glossary-roas", "revision_id": "rev-1",
+  "goal": "Publish a glossary page for the marketing term ROAS",
+  "nodes": [
+    { "id": "writer", "kind": "agent", "title": "Writer", "timeout_ms": 60000, "max_attempts": 2,
+      "effect_policy": { "policy": "side_effect_free" },
+      "instructions": "Write a glossary page in Markdown for the term ROAS (return on ad spend). First Read work/feedback.md: it holds the checker's complaint about your last draft, or 'none'. Format: a '# ' title, '**Definition:**' under 60 words, '**Worked example:**' with numbers, '**Related terms:**' with exactly three terms. Reply with the page only, no code fence." },
+    { "id": "checker", "kind": "command", "title": "Checker", "timeout_ms": 30000, "max_attempts": 2,
+      "effect_policy": { "policy": "side_effect_free" }, "command": "node check.mjs" },
+    { "id": "gate", "kind": "human-approval", "title": "Human gate", "prompt": "Publish work/draft.md to out/roas.md?" },
+    { "id": "publisher", "kind": "command", "title": "Publisher", "timeout_ms": 10000, "max_attempts": 2,
+      "effect_policy": { "policy": "idempotent", "idempotency_key_template": "{run_id}-publish" },
+      "command": "mkdir -p out && cp work/draft.md out/roas.md" }
+  ],
+  "edges": [
+    { "id": "e1", "kind": "fixed", "from": "writer", "to": "checker" },
+    { "id": "e2", "kind": "conditional", "from": "checker", "to": "gate", "route": "pass" },
+    { "id": "e3", "kind": "back_edge", "from": "checker", "to": "writer", "route": "revise", "max_traversals": 2 },
+    { "id": "e4", "kind": "fixed", "from": "gate", "to": "publisher" }
+  ],
+  "entry_node_ids": ["writer"], "concurrency_limit": 1, "terminal_verification_node_id": "publisher"
+}

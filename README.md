@@ -12,10 +12,11 @@ I run about ten scheduled marketing pipelines in production (content, reporting,
 
 The agent writes `RUN.md`. Call counts and token totals come from the bridge log, not from the agent.
 
-## Entries (17)
+## Entries (18)
 
 | # | Repository | Language | Clean install (CI) | Hands-on | Verdict |
 |---|---|---|---|---|---|
+| [021](lab/021-oh-my-claudecode/RUN.md) | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) |  | pending | [partly works — oh-my-claude-sisyphus 5.29.0 (npm, latest), Claude Code 2.1.358 as host, Node 24, macOS arm64. The `omc graph` runtime ran the whole shared task. `omc setup` and the in-session modes (`/autopilot`, `/team`) were not tested.](lab/021-oh-my-claudecode/RUN.md) |  |
 | [020](lab/020-t3code/RUN.md) | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) |  | pending | [works — t3 0.1.17 (npm, latest; self-contained runtime from the GitHub release), driving opencode-ai 1.19.6, macOS arm64](lab/020-t3code/RUN.md) |  |
 | [019](lab/019-orca/RUN.md) | [stablyai/orca](https://github.com/stablyai/orca) |  | pending | [does not work (in this sandbox) — Orca 1.4.320 (GitHub release `Orca-1.4.320-arm64-mac.zip`, latest per `latest-mac.yml`, released 2026-12-23), macOS arm64](lab/019-orca/RUN.md) |  |
 | [018](lab/018-edict/RUN.md) | [cft0808/edict](https://github.com/cft0808/edict) |  | pending | [partly works — edict main @ 14a2075 (2026-05-06, no release tags) on OpenClaw 2026.12.14 (npm), Python 3.10.6](lab/018-edict/RUN.md) |  |
